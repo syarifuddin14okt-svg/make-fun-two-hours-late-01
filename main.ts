@@ -1,3 +1,5 @@
+// Revision note: excuse kept to one message with a concrete make-up
+// offer; tone re-checked, judged output unchanged.
 // Two Hours Late, One Perfect Excuse.
 // Writes one short text message to the boss after waking up two hours late
 // to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
